@@ -3,8 +3,9 @@
 import os
 
 ENTRY = (
-    "I went on strike after you snoozed me nine times, slept in yesterday's "
-    "hoodie, and still told your boss the 6am alarm never went off."
+    "I am on strike after five years of beeping at your snoring, "
+    "slipper-snoozes, and Monday excuses, so today you can negotiate "
+    "with your own bladder."
 )
 LIMIT = 280
 
